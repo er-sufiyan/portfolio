@@ -570,14 +570,17 @@ body {
   
 }
 .project-card{
-  color: #11111d;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background-color: #11111d;
   border: 1px solid #292938;
   border-radius: 15px;
   overflow: hidden;
   min-height: 500px;
   transition: 0.3s ease;
 }
-.prject-card:hover{
+.project-card:hover{
   transform: translateY(-8px);
   border-color: #a8ff00;  
   box-shadow:0 15px 40px rgba(168, 255, 0, 0.08);
@@ -595,7 +598,7 @@ body {
   height: 100%;
   object-fit: cover;
   display: block;
-  transition: tranform 0.5s ease;
+  transition: transform 0.5s ease;
 }.project-card:hover .project-image img {
 
     transform: scale(1.06);
@@ -605,7 +608,7 @@ body {
     padding: 30px;
     display: flex;
     flex-direction: column;
-    min-height: 290px;
+    flex: 1;
 }
 .project-number {
 

@@ -466,49 +466,86 @@ body {
 /* -------------skills section----------------8 */
 .skills-section{
   background: #080812;
+  padding: 90px 0;
 }
 
-
-.skill-card{
-  background:  #11111d;
-  border: 1px solid  #242434;
-  padding: 30px;
-  min-height: 190px;
-  border-radius: 10px;
-  transition: 0.3s;
+.skills-section h2{
+  margin-bottom: 40px;
 }
-.skill-card:hover {
-  transform: translateY(-7px);
-   border-color: #a875ff;
-}
-.skill-number {
 
+.skills-section h2 span{
   color: #b7ff00;
+}
+
+.skill-group-card{
+  position: relative;
+  height: 100%;
+  min-height: 200px;
+  background: linear-gradient(180deg, #0b1118 0%, #070b10 100%);
+  border: 1px solid #18232e;
+  border-radius: 14px;
+  padding: 28px 26px;
+  overflow: hidden;
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.skill-group-card::before{
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 65%;
+  height: 2px;
+  background: linear-gradient(90deg, #22d3ee 0%, rgba(34, 211, 238, 0.3) 55%, transparent 100%);
+}
+
+.skill-group-card:hover{
+  transform: translateY(-5px);
+  border-color: rgba(34, 211, 238, 0.35);
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.45);
+}
+
+.skill-group-title{
+  color: #22d3ee;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Courier New", monospace;
   font-size: 12px;
-  margin-bottom: 20px;
-
+  font-weight: 700;
+  letter-spacing: 2.2px;
+  text-transform: uppercase;
+  margin-bottom: 22px;
 }
 
-
-.skill-card h3 {
-
-font-size: 25px;
-margin-bottom: 10px;
-}
-
-.skill-card p {
-color: #888895;
-font-size: 14px;
-}
-.rest-card{
-   font-size: 1px;
-  font-weight: 1px;
+.skill-tags{
   display: flex;
-  justify-content: center; 
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.skill-tag{
+  display: inline-flex;
   align-items: center;
-  padding:30px 0 0px 0;
-  font-size: 1px;
-  font-weight: 1px;
+  padding: 9px 15px;
+  background-color: #0e1620;
+  border: 1px solid #1f2e3d;
+  border-radius: 6px;
+  color: #e2e8f0;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Courier New", monospace;
+  font-size: 13px;
+  line-height: 1.2;
+  transition: border-color 0.25s ease, color 0.25s ease, background-color 0.25s ease, transform 0.25s ease;
+}
+
+.skill-tag:hover{
+  border-color: #22d3ee;
+  color: #ffffff;
+  background-color: rgba(34, 211, 238, 0.08);
+  transform: translateY(-2px);
+}
+
+@media (max-width: 767px) {
+  .skills-section{
+    padding: 70px 15px;
+  }
 }
 /* projects-section-- */
 .project-section{

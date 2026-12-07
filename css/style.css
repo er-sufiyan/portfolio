@@ -1084,8 +1084,15 @@ body {
 
 
     .contact-link {
-        margin-top: 5px;
+        margin-top: 0;
+        border: none;
+        border-radius: 0;
+        padding: 8px 0 !important;
         align-self: flex-start;
+    }
+    .contact-link:hover {
+        background-color: transparent;
+        color: var(--green);
     }
 
 

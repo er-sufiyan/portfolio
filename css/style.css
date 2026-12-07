@@ -474,15 +474,15 @@ body {
 }
 
 .skills-section h2 span{
-  color: #b7ff00;
+  color: var(--light-purple);
 }
 
 .skill-group-card{
   position: relative;
   height: 100%;
   min-height: 200px;
-  background: linear-gradient(180deg, #0b1118 0%, #070b10 100%);
-  border: 1px solid #18232e;
+  background: linear-gradient(180deg, #141421 0%, #10101b 100%);
+  border: 1px solid #242434;
   border-radius: 14px;
   padding: 28px 26px;
   overflow: hidden;
@@ -496,17 +496,17 @@ body {
   left: 0;
   width: 65%;
   height: 2px;
-  background: linear-gradient(90deg, #22d3ee 0%, rgba(34, 211, 238, 0.3) 55%, transparent 100%);
+  background: linear-gradient(90deg, var(--green) 0%, var(--purple) 55%, transparent 100%);
 }
 
 .skill-group-card:hover{
   transform: translateY(-5px);
-  border-color: rgba(34, 211, 238, 0.35);
-  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.45);
+  border-color: #a875ff;
+  box-shadow: 0 14px 32px rgba(139, 92, 246, 0.14);
 }
 
 .skill-group-title{
-  color: #22d3ee;
+  color: var(--green);
   font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Courier New", monospace;
   font-size: 12px;
   font-weight: 700;
@@ -525,10 +525,10 @@ body {
   display: inline-flex;
   align-items: center;
   padding: 9px 15px;
-  background-color: #0e1620;
-  border: 1px solid #1f2e3d;
+  background-color: #161626;
+  border: 1px solid #30303e;
   border-radius: 6px;
-  color: #e2e8f0;
+  color: #ddddE5;
   font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Courier New", monospace;
   font-size: 13px;
   line-height: 1.2;
@@ -536,9 +536,9 @@ body {
 }
 
 .skill-tag:hover{
-  border-color: #22d3ee;
+  border-color: var(--green);
   color: #ffffff;
-  background-color: rgba(34, 211, 238, 0.08);
+  background-color: rgba(183, 255, 0, 0.08);
   transform: translateY(-2px);
 }
 
